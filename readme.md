@@ -1,7 +1,5 @@
 # MSX Lookout
 
-Project page: [yahyafaisal.dev/msx](https://yahyafaisal.dev/msx)
-
 Track Muscat Stock Exchange (MSX) prices on your machine: watchlist, charts, alerts, daily digests. Read the market without an account; change shared data or kick ingest with an operator key in Settings.
 
 Tauri (Windows) · static web client · Supabase
